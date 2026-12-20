@@ -1,12 +1,12 @@
 // Download links. Paste each installer's public URL between the quotes.
 // While a link is empty, its button goes to the contact form instead.
 // The version shown under each button is read from the file name.
-var BASE = "https://github.com/drshantanud/dicomviewer-downloads/releases/download/v0.1.0.58/";
+var BASE = "https://github.com/drshantanud/dicomviewer-downloads/releases/download/v0.1.0.110/";
 var DOWNLOADS = {
-  demo:   BASE + "DicomViewer-Demo-Setup-0.1.0.61.exe",
-  basic:  BASE + "DicomViewer-Basic-Setup-0.1.0.58.exe",
-  full:   BASE + "DicomViewer-Setup-0.1.0.58.exe",
-  cathos: ""   // DicomViewer-CathOS-Setup-<version>.exe
+  demo:   BASE + "SD-DICOM-Viewer-Demo-Setup-0.1.0.110.exe",
+  basic:  BASE + "SD-DICOM-Viewer-Basic-Setup-0.1.0.110.exe",
+  full:   BASE + "SD-DICOM-Viewer-Setup-0.1.0.110.exe",
+  cathos: ""   // SD-DICOM-Viewer-CathOS-Setup-<version>.exe
 };
 
 document.querySelectorAll("[data-download]").forEach(function (a) {
