@@ -1,4 +1,4 @@
-# DICOM Viewer website
+# SD DICOM Viewer website
 
 Static product and download site, deployed with Netlify.
 
